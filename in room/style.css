@@ -1,0 +1,38 @@
+body{
+  background-color: #600719;
+}
+.container {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 24px;
+  background: #3a030eb4;
+  border-radius: 12px;
+  font-family: Arial, sans-serif;
+  color: rgb(245, 249, 252);
+}
+input, button {
+  padding: 10px;
+  background-color: #faf6ed;
+  border: none;
+}
+#deleteAllBtn{
+    margin-left: 229px;
+}
+li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 10px;
+  background: #600719;
+  list-style: none;
+}
+.taskText { flex: 1; }
+.completed .taskText {
+  text-decoration: line-through;
+  color: gray;}
+.count{
+    font-size: 20px;
+}
+.doneBtn { background: seagreen; color: white; }
+.deleteBtn { background: crimson; color: white; }

@@ -1,5 +1,12 @@
+*{
+  font-family: sans-serif;
+}
 body{
   background-color: #600719;
+}
+h1{
+  text-align: center;
+  color: rgb(245, 249, 252);
 }
 .container {
   max-width: 550px;
